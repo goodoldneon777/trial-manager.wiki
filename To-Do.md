@@ -1,9 +1,6 @@
 # Bugs
-* Sort comment list by comment_dt instead of comment_seq.
 
 # Improvements
-* Make the main and search pages mobile friendly.
-* Turn trial names into links on the main page.
 * Convert PHP connection string variables to environment variables.
 * Change alert prompts to centered overlays. Use modal? https://nakupanda.github.io/bootstrap3-dialog/
 * Widen the error boxes.
