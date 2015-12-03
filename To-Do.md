@@ -1,6 +1,6 @@
 # Bugs
 * Create page not working on work server: undeclared variables. In m-trialInfo.php, declare trialName/startDate/etc. as blank strings when trialSeq is null.
-* Closing 'success' dialogs should have the same effect as clicking 'OK'.
+* Make all dialog boxes uncloseable.
 * Error holder is too wide for portrait mobile.
 
 # Improvements
