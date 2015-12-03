@@ -1,6 +1,7 @@
 # Bugs
 * Create page not working on work server: undeclared variables. In m-trialInfo.php, declare trialName/startDate/etc. as blank strings when trialSeq is null.
 * Make all dialog boxes uncloseable.
+* In the trial heat data module, if the user enters a space in heat or tap year, they aren't prompted with a "missing value" error. They get a generic "something went wrong" error.
 * Error holder is too wide for portrait mobile.
 
 # Improvements
@@ -8,6 +9,7 @@
 * Add delete button to comments on update page. Currently, to delete a comment, the user has to clear the date and text of a comment.
 * Add create_dt and update_dt fields to the trial table.
 * Readonly version of the update page uses readonly input boxes, which have an ugly gray look. Replace them with something more visually appealing.
+* Add trial_name, trial_start_dt, and trial_end_dt to the trial_ht table.
 
 # Features
 * Checkbox to hide trial from the main page. But will still be searchable.
