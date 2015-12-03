@@ -1,7 +1,7 @@
 # Bugs
 * Create page not working on work server: undeclared variables. In m-trialInfo.php, declare trialName/startDate/etc. as blank strings when trialSeq is null.
 * Make all dialog boxes uncloseable.
-* In the trial heat data module, if the user enters a space in heat or tap year, they aren't prompted with a "missing value" error. They get a generic "something went wrong" error.
+* In the trial heat data module doesn't give a "missing tap year" error when a space is used for tap year.
 * Error holder is too wide for portrait mobile.
 
 # Improvements
