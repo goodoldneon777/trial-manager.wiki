@@ -13,3 +13,4 @@
 * Checkbox to hide trial from the main page. But will still be searchable.
 * "Add Comment" button to view page.
 * Footer.
+* Trial groups. Trial group info will be very similar to trial info, and trial groups will also be commentable. The key difference is that trial groups "contain" trials. Trial groups will have readonly-access to trials: trials are merely linked to.
